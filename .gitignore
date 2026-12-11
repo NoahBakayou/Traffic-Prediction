@@ -39,3 +39,11 @@ __pycache__/
 .DS_Store
 .vscode/
 .idea/
+
+# Final submission files and saved GRU experiments.
+!/submission.csv
+!/outputs/
+/outputs/*
+!/outputs/gru_improvement/
+/outputs/gru_improvement/*
+!/outputs/gru_improvement/*.pt
